@@ -1,0 +1,6 @@
+{
+  "name": "Xanh SM - Cổng Thông Tin & Hệ Sinh Thái Dịch Vụ",
+  "description": "Website doanh nghiệp chính thức của Xanh SM giới thiệu hệ sinh thái di chuyển xanh, dịch vụ taxi, bike, luxury, các chiến dịch cộng đồng, lộ trình phát triển và thư viện truyền thông chuyên nghiệp.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
